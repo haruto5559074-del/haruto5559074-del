@@ -136,13 +136,16 @@
   </a>
 </p>
 
-> 💡 Replace `your-repo-name-1` / `your-repo-name-2` with your actual repository names so the project cards render correctly.
+> 💡 Replace `haruto5559074-del` / `haruto5559074-del` with your actual repository names so the project cards render correctly.
 
 ---
 
 <h3 align="left">🎓 Certifications & Learning Path</h3>
 
 - [ ] CompTIA Security+
+- [ ] Python Developer
+- [ ] Java OOP
+- [ ] WEB DEVELOPEMNT | Responsive Design
 - [ ] Certified Ethical Hacker (CEH)
 - [ ] OSCP (Offensive Security Certified Professional)
 - [ ] AWS Certified Cloud Practitioner
