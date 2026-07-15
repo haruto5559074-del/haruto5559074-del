@@ -129,19 +129,19 @@
 
 <p align="center">
   <a href="https://github.com/haruto5559074-del/Netflix-Clone">
-    <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=haruto5559074-del&repo=Netflix-Clone&theme=dark&bg_color=0D1117&title_color=39FF14&icon_color=39FF14&text_color=C9D1D9&border_color=39FF14" />
+    <img width="45%" src="https://github-stats-extended.vercel.app/api/pin/?username=haruto5559074-del&repo=Netflix-Clone&theme=dark&bg_color=0D1117&title_color=39FF14&icon_color=39FF14&text_color=C9D1D9&border_color=39FF14" />
   </a>
   <a href="https://github.com/haruto5559074-del/Chess-Game">
-    <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=haruto5559074-del&repo=Chess-Game&theme=dark&bg_color=0D1117&title_color=39FF14&icon_color=39FF14&text_color=C9D1D9&border_color=39FF14" />
+    <img width="45%" src="https://github-stats-extended.vercel.app/api/pin/?username=haruto5559074-del&repo=Chess-Game&theme=dark&bg_color=0D1117&title_color=39FF14&icon_color=39FF14&text_color=C9D1D9&border_color=39FF14" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/haruto5559074-del/Quiz-App">
-    <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=haruto5559074-del&repo=Quiz-App&theme=dark&bg_color=0D1117&title_color=39FF14&icon_color=39FF14&text_color=C9D1D9&border_color=39FF14" />
+    <img width="45%" src="https://github-stats-extended.vercel.app/api/pin/?username=haruto5559074-del&repo=Quiz-App&theme=dark&bg_color=0D1117&title_color=39FF14&icon_color=39FF14&text_color=C9D1D9&border_color=39FF14" />
   </a>
   <a href="https://github.com/haruto5559074-del/Grocery-System">
-    <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=haruto5559074-del&repo=Grocery-System&theme=dark&bg_color=0D1117&title_color=39FF14&icon_color=39FF14&text_color=C9D1D9&border_color=39FF14" />
+    <img width="45%" src="https://github-stats-extended.vercel.app/api/pin/?username=haruto5559074-del&repo=Grocery-System&theme=dark&bg_color=0D1117&title_color=39FF14&icon_color=39FF14&text_color=C9D1D9&border_color=39FF14" />
   </a>
 </p>
 
@@ -160,7 +160,7 @@
 <h3 align="left">🏆 GitHub Trophies</h3>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=haruto5559074-del&theme=algolia&no-frame=true&row=1&column=7" />
+  <img src="https://github-trophies.vercel.app/?username=haruto5559074-del&theme=algolia&no-frame=true&row=1&column=7" />
 </p>
 
 ---
@@ -168,8 +168,8 @@
 <h3 align="left">📊 GitHub Stats</h3>
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=haruto5559074-del&show_icons=true&theme=dark&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=39FF14&icon_color=39FF14&text_color=C9D1D9&border_color=39FF14" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=haruto5559074-del&layout=compact&theme=dark&bg_color=0D1117&title_color=39FF14&text_color=C9D1D9&border_color=39FF14" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=haruto5559074-del&show_icons=true&theme=dark&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=39FF14&icon_color=39FF14&text_color=C9D1D9&border_color=39FF14" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=haruto5559074-del&layout=compact&theme=dark&bg_color=0D1117&title_color=39FF14&text_color=C9D1D9&border_color=39FF14" />
 </p>
 
 <p align="center">
