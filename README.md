@@ -128,24 +128,28 @@
 <h3 align="left">📌 Featured Projects</h3>
 
 <p align="center">
-  <a href="https://github.com/haruto5559074-del">
-    <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=haruto5559074-del&repo=your-repo-name-1&theme=dark&bg_color=0D1117&title_color=39FF14&icon_color=39FF14&text_color=C9D1D9&border_color=39FF14" />
+  <a href="https://github.com/haruto5559074-del/Netflix-Clone">
+    <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=haruto5559074-del&repo=Netflix-Clone&theme=dark&bg_color=0D1117&title_color=39FF14&icon_color=39FF14&text_color=C9D1D9&border_color=39FF14" />
   </a>
-  <a href="https://github.com/haruto5559074-del">
-    <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=haruto5559074-del&repo=your-repo-name-2&theme=dark&bg_color=0D1117&title_color=39FF14&icon_color=39FF14&text_color=C9D1D9&border_color=39FF14" />
+  <a href="https://github.com/haruto5559074-del/Chess-Game">
+    <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=haruto5559074-del&repo=Chess-Game&theme=dark&bg_color=0D1117&title_color=39FF14&icon_color=39FF14&text_color=C9D1D9&border_color=39FF14" />
   </a>
 </p>
 
-> 💡 Replace `haruto5559074-del` / `haruto5559074-del` with your actual repository names so the project cards render correctly.
+<p align="center">
+  <a href="https://github.com/haruto5559074-del/Quiz-App">
+    <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=haruto5559074-del&repo=Quiz-App&theme=dark&bg_color=0D1117&title_color=39FF14&icon_color=39FF14&text_color=C9D1D9&border_color=39FF14" />
+  </a>
+  <a href="https://github.com/haruto5559074-del/Grocery-System">
+    <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=haruto5559074-del&repo=Grocery-System&theme=dark&bg_color=0D1117&title_color=39FF14&icon_color=39FF14&text_color=C9D1D9&border_color=39FF14" />
+  </a>
+</p>
 
 ---
 
 <h3 align="left">🎓 Certifications & Learning Path</h3>
 
 - [ ] CompTIA Security+
-- [ ] Python Developer
-- [ ] Java OOP
-- [ ] WEB DEVELOPEMNT | Responsive Design
 - [ ] Certified Ethical Hacker (CEH)
 - [ ] OSCP (Offensive Security Certified Professional)
 - [ ] AWS Certified Cloud Practitioner
@@ -228,3 +232,4 @@
 </p>
 
 <p align="center"><i>🛡️ "Security is not a product, but a process." — Thanks for visiting my profile!</i></p>
+
